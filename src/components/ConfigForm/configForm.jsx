@@ -95,8 +95,9 @@ function ConfigForm() {
     async function handleStateSubmit(event){
         event.preventDefault();
         sessionStorage.clear();
-        const formData = new FormData(event.target);
-        const file = formData.get('state');
+
+        const fileInput = event.currentTarget.querySelector('input[name="state"]');
+        const file = fileInput?.files?.[0];
         if (!file || file.size === 0) return;
         try {
             const text = await file.text();
@@ -163,7 +164,7 @@ function ConfigForm() {
                 </select>
                 <br/>
                 <label htmlFor="backlog">Importer le backlog </label>
-                <input type="file" name="backlog" id={"file"}  required/>
+                <input type="file" name="backlog" id='backlog'  required/>
                 <div>
                     <button type="submit">Valider</button>
                 </div>
@@ -172,10 +173,10 @@ function ConfigForm() {
             <p className={"error"}>{erreur}</p>
             <h2>Charger une sauvegarde</h2>
             <form onSubmit={handleStateSubmit}>
-                <label htmlFor="state">Importer le fichier de sauvegarde</label>
-                <input type="file" name="state" id={"file"}  required/>
+                <label htmlFor='state'>Importer le fichier de sauvegarde</label>
+                <input type="file" name="state" id="state"  required/>
                 <div>
-                    <button type="submit">Valider</button>
+                    <button type="submit" name="state" id='state'>Valider</button>
                 </div>
             </form>
             <p>{messagestate}</p>
