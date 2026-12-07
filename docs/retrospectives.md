@@ -33,7 +33,10 @@ Chacun écrit **seul 1 idée par colonne**, puis mise en commun.
 
 | US | Estimation (points) | Temps réel passé | Commentaire |
 |---|---|---|---|
-|US-04 |5 |4 | |
+|US-04 |5 |4 |-|
+|US-01 |3 |2 ||
+|US-02 |3 |2 ||
+
 
 Conclusion sur l'estimation en difficulté (2 lignes) :
 
