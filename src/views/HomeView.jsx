@@ -5,7 +5,6 @@ function HomeView() {
 
   return (
       <>
-        <HelloWorld />
         <ConfigForm />
       </>
   );

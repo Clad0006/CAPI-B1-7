@@ -25,3 +25,8 @@
   - Demande: compléter et corriger code pour exporter backlog
   - Résultat: downloadJSON.jsx - function nextFunc(result) - function exportResult()
   - Modifications : aucune 
+
+## Apparence de l'application
+ - Demande : générer un fichier de style pour donner une structure minimale à l'application
+ - Résultat : src/index.css
+ - Modifications : aucune
