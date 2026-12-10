@@ -12,16 +12,16 @@ Il fallait choisir un langage adapté à une application avec formulaires, vote 
 
 ## Options envisagées
 
-1. **Java** : langage autorisé par le sujet, que nous avions retenu au départ. Inconvénient : une interface avec formulaires et affichage dynamique des votes y est plus lourde à construire.
-2. **React (technologies web, JavaScript)** : l'interface se construit par composants et la lecture et l'écriture de JSON sont intégrées au langage. Inconvénient : il faudrait changer de technologie après le début du projet.
+1. **Java** : Langage autorisé par le sujet, que nous avions retenu au départ. Inconvénient : une interface avec formulaires et affichage dynamique des votes y est plus lourde à construire. De plus l'application n'a pas besoin de back-end et fonctionne uniquement sur le client, ce choix était donc inadapté.
+2. **React (technologies web, JavaScript)** : L'interface se construit par composants et la lecture et l'écriture de JSON sont intégrées au langage. Inconvénient : il faudrait changer de technologie après le début du projet.
 
 ## Décision
 
-Nous avons décidé de passer de Java à React, plus adapté à une application centrée sur l'interface et sur le JSON. Nous n'avions pas encore écrit beaucoup de code, car la décision a été prise au début du projet : le changement a donc été facile. Le code est organisé en séparant la logique de validation (src/functions/validation.jsx) des composants d'interface (configForm.jsx, playersForm.jsx, downloadJSON.jsx).
+Nous avons décidé de passer de Java à React, plus adapté à une application centrée sur l'interface et sur le JSON. Nous n'avions pas encore écrit beaucoup de code, car la décision a été prise au début du projet : le changement a donc été facile. Le code est organisé en séparant la logique de validation (src/functions/validation.jsx) des composants d'interface (configForm.jsx, playersForm.jsx, downloadJSON.jsx). L'utilisation de React nous a permis de facilement construire une interface dynamique et adaptée au besoin.
 
 ## Conséquences
 
 - **Positives** : un code plus léger, avec un composant par écran, ce qui facilite le travail à distance. La validation, isolée de l'interface, a pu être testée avant d'être écrite. Le changement n'a presque rien coûté.
 - **Négatives** (ce que l'on accepte de perdre) : le temps passé sur Java avant de changer.
-- Ce qui nous ferait revenir sur cette décision : rien à ce stade.
+- Ce qui nous ferait revenir sur cette décision : Si le projet devenait plus complexe et se mettait à nécessiter un serveur, nous le construirions probablement en Java. Pour ce qui est du coté client, nous ne reviendrions pas sur le changement car ca ne serait pas adapté.
 
