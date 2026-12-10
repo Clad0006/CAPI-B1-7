@@ -8,7 +8,7 @@
 - **Liens** : US-04, US-07 ; Passage d'un projet Java à un projet React car plus adapté (titre du commit)
 
 ## Contexte
-Il fallait choisir un langage adapté à une application avec formulaires, vote à tour de rôle sur un même appareil et chargement et export de fichiers JSON, ainsi qu'une organisation du code qui permette de se répartir le travail à distance et de tester les règles de validation. Contraintes : deux sprints et un binôme travaillant à distance.
+Il fallait choisir un langage adapté à une application avec formulaires, vote à tour de rôle sur un même appareil et chargement et export de fichiers JSON. Il fallait aussi une organisation du code qui permette de se répartir le travail à distance et de tester les règles de validation. Contraintes : deux sprints et un binôme travaillant à distance.
 
 ## Options envisagées
 
