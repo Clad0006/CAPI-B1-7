@@ -18,3 +18,11 @@ Pour lancer l'application, suivez les étapes ci-dessous :
 ## Lancer les tests
 Pour exécuter les tests de l'application, utilisez la commande suivante :
 - `npm run test`
+
+### Formats des fichiers JSON
+
+ - [Voir les fichiers d'exemples](./exemples)
+
+### Artéfacts de CI
+
+ - Pour chaque lancement de la CI, les artéfacts sont générés tout en bas de la page de CI, dans la section "Artéfacts"
