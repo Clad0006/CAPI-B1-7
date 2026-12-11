@@ -1,7 +1,5 @@
 # ADR-01 : Choix du langage et de l'organisation du code.
 
-> 8 à 12 lignes suffisent. ADR-01 : choix du langage et de l'organisation du code. ADR-02 : décisions sur les règles de validation.
-
 - **Date** : 02/11/2026
 - **Statut** : acceptée
 - **Auteurs** : A et B
