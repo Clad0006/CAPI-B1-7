@@ -21,7 +21,7 @@ Nous avons décidé de passer de Java à React, plus adapté à une application 
 
 ## Conséquences
 
-- **Positives** : un code plus léger, avec un composant par écran, ce qui facilite le travail à distance. La validation, isolée de l'interface, a pu être testée avant d'être écrite. Le changement n'a presque rien coûté.
+- Positives : un code plus léger, avec un composant par écran, ce qui facilite le travail à distance. La validation, isolée de l'interface, a pu être testée avant d'être écrite. Le changement n'a presque rien coûté.
 - **Négatives** (ce que l'on accepte de perdre) : le temps passé sur Java avant de changer.
 - Ce qui nous ferait revenir sur cette décision : Si le projet devenait plus complexe et se mettait à nécessiter un serveur, nous le construirions probablement en Java. Pour ce qui est du coté client, nous ne reviendrions pas sur le changement car ca ne serait pas adapté.
 
